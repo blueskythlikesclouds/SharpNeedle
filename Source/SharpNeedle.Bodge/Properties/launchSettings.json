@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SharpNeedle.Bodge": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sonic Generations\\mods\\GenerationsRaytracing\\disk\\bb3\\SonicNoAO.ar\\chr_Sonic_HD_noao.model\"\r\n\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sonic Generations\\mods\\UnleashedModelMod\\disk\\bb3\\Sonic\\chr_Sonic_HD.model\"\r\n\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sonic Generations\\mods\\GenerationsRaytracing\\disk\\FBX\\SonicRoot\\SonicRoot_noao.model\"\r\n\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sonic Generations\\mods\\GenerationsRaytracing\\disk\\bb3\\SonicNoAO.ar\\SonicRoot_noao.model\""
+    }
+  }
+}
